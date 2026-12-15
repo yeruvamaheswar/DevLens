@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "check": "tsc --noEmit",
+    "test": "npm run test:tracer && npm run test:capture && npm run test:sync && npm run test:record && npm run test:link && npm run test:rerun && npm run test:replay && npm run test:questions && npm run test:agent && npm run test:widget && npm run test:recruiter && npm run test:t3 && npm run test:journey && npm run test:ingest",
     "test:tracer": "vitest run packages/core/tracer.test.ts",
     "demo": "tsx packages/core/demo.ts",
     "demo:smoke": "tsx packages/core/smoke.ts",
